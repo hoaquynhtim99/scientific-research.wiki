@@ -15,4 +15,6 @@ CREATE TABLE nv4_vi_scientific_research_agencies (
   KEY status (status),
   UNIQUE KEY alias (alias)
 ) ENGINE=MyISAM;
+
+ALTER TABLE `nv4_vi_scientific_research_rows` ADD agencyid smallint(5) unsigned NOT NULL DEFAULT '0' COMMENT 'Đơn vị' AFTER `sectorid`;
 ```
