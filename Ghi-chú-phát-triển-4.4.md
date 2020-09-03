@@ -17,4 +17,5 @@ CREATE TABLE nv4_vi_scientific_research_agencies (
 ) ENGINE=MyISAM;
 
 ALTER TABLE `nv4_vi_scientific_research_rows` ADD agencyid smallint(5) unsigned NOT NULL DEFAULT '0' COMMENT 'Đơn vị' AFTER `sectorid`;
+ALTER TABLE `nv4_vi_scientific_research_rows` ADD INDEX `agencyid` (`agencyid`);
 ```
